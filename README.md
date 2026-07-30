@@ -32,6 +32,7 @@ Thank you for following me! https://cybdetective.com
   - [Domain/DNS/IP lookup](#domaindnsip-lookup)
   - [Mobile Apps Endpoints](#mobile-apps-endpoints)
   - [Scraping](#scraping)
+  - [PDF OCR](#pdf-ocr)
   - [Whois](#whois)
   - [GEO IP](#geo-ip)
   - [Wi-fi lookup](#wi-fi-lookup)
@@ -167,6 +168,12 @@ Thank you for following me! https://cybdetective.com
 | -------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | WebScraping.AI | https://webscraping.ai/  | Web Scraping API with built-in proxies and JS rendering                                                                         | FREE  |
 | ZenRows        | https://www.zenrows.com/ | Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies    apiKey    Yes    Unknown | FREE  |
+
+## PDF OCR
+
+| Name      | Link                                  | Description                                              | Price          |
+| --------- | ------------------------------------- | -------------------------------------------------------- | -------------- |
+| OCRmyPDF  | https://github.com/ocrmypdf/OCRmyPDF  | Adds an OCR text layer to any scanned PDF, making it searchable and copy-pasteable while keeping the original layout. Great for turning image-only documents into machine-readable text for investigations. | FREE (open source) |
 
 ## Whois
 
