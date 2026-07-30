@@ -173,7 +173,7 @@ Thank you for following me! https://cybdetective.com
 
 | Name      | Link                                  | Description                                              | Price          |
 | --------- | ------------------------------------- | -------------------------------------------------------- | -------------- |
-| OCRmyPDF  | https://github.com/ocrmypdf/OCRmyPDF  | Adds an OCR text layer to any scanned PDF, making it searchable and copy-pasteable while keeping the original layout. Great for turning image-only documents into machine-readable text for investigations. | FREE (open source) |
+| Unlimited-OCR | https://github.com/baidu/Unlimited-OCR | Baidu's vision-language OCR model for "one-shot long-horizon" document parsing. Extracts text from complex, multi-page layouts in a single pass. Handles images and multi-page PDFs (converted to images), with batch processing and OpenAI-compatible streaming APIs. Runs via Huggingface Transformers, vLLM, or SGLang. | FREE (MIT, open source) |
 
 ## Whois
 
