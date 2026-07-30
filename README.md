@@ -32,6 +32,7 @@ Thank you for following me! https://cybdetective.com
   - [Domain/DNS/IP lookup](#domaindnsip-lookup)
   - [Mobile Apps Endpoints](#mobile-apps-endpoints)
   - [Scraping](#scraping)
+  - [PDF OCR](#pdf-ocr)
   - [Whois](#whois)
   - [GEO IP](#geo-ip)
   - [Wi-fi lookup](#wi-fi-lookup)
@@ -167,6 +168,12 @@ Thank you for following me! https://cybdetective.com
 | -------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ----- |
 | WebScraping.AI | https://webscraping.ai/  | Web Scraping API with built-in proxies and JS rendering                                                                         | FREE  |
 | ZenRows        | https://www.zenrows.com/ | Web Scraping API that bypasses anti-bot solutions while offering JS rendering, and rotating proxies    apiKey    Yes    Unknown | FREE  |
+
+## PDF OCR
+
+| Name      | Link                                  | Description                                              | Price          |
+| --------- | ------------------------------------- | -------------------------------------------------------- | -------------- |
+| Unlimited-OCR | https://github.com/baidu/Unlimited-OCR | Baidu's vision-language OCR model for "one-shot long-horizon" document parsing. Extracts text from complex, multi-page layouts in a single pass. Handles images and multi-page PDFs (converted to images), with batch processing and OpenAI-compatible streaming APIs. Runs via Huggingface Transformers, vLLM, or SGLang. | FREE (MIT, open source) |
 
 ## Whois
 
